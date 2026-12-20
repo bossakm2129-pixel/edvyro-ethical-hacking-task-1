@@ -1,0 +1,9 @@
+Isolation check, 2026-12-20T07:57:53.260Z
+Ports: 4871
+This computer's network addresses: 192.168.56.1, 10.159.165.28
+
+PASS  127.0.0.1:4871 answers (the lab is running)
+PASS  192.168.56.1:4871 no answer on "Ethernet 2"
+PASS  10.159.165.28:4871 no answer on "Wi-Fi"
+
+All checks passed: the lab answers only on this computer.
