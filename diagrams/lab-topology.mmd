@@ -1,0 +1,13 @@
+%% Lab topology: Aman Mishra, Task 1
+flowchart LR
+  subgraph host["My computer: Microsoft Windows 10 Pro, firewall ON"]
+    browser["Browser profile: Lab"]
+    proxy["OWASP ZAP proxy (optional): 127.0.0.1:8080"]
+    target["Practice target: Vidyanta Notice Board, 127.0.0.1:4871"]
+  end
+  router["Home Wi-Fi router"]
+  phone["My phone, same Wi-Fi"]
+  internet(("Internet"))
+  browser --> proxy --> target
+  host --- router --- internet
+  phone -. "phone test: cannot open :4871" .-> target
