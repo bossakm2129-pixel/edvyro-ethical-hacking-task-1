@@ -1,0 +1,13 @@
+IP,Hostname,Status,Open Ports / Services,Note
+192.0.2.1,lab-gateway,Up,"22 SSH, 53 DNS, 80 HTTP admin",Admin login reachable
+192.0.2.5,lab-web01,Up,"80 HTTP nginx, 443 HTTPS, 8080 Tomcat",Tomcat also exposed
+192.0.2.6,lab-db01,Up,"3306 MySQL, 6379 Redis",Database services reachable from lab network
+192.0.2.7,lab-files01,Up,"21 FTP, 139/445 Samba 4.6.2",Anonymous FTP allowed, lab-accounts-backup.zip visible, SMB signing not required
+192.0.2.8,lab-ci01,Up,"22 SSH, 8080 Jenkins",Jenkins dashboard reachable
+192.0.2.9,lab-win01,Up,"135 RPC, 139/445 SMB, 3389 RDP",Windows build 10.0.19045, patch status to verify
+192.0.2.10,Unknown IP camera,Up,"80 HTTP Boa HTTPD, 554 RTSP",UNREGISTERED device, not in asset register, report to technician
+192.0.2.11,lab-mon01,Up,"3000 Grafana, 9090 Prometheus",Monitoring dashboards reachable
+192.0.2.12,lab-print01,Up,"631 CUPS, 9100 JetDirect",Printer services exposed
+192.0.2.13,In asset register,Not found,,Registered but did not appear up in scan, check power/IP
+192.0.2.14,lab-dev02,Up,"22 SSH OpenSSH 7.4, 2049 NFS",Old SSH version, NFS share to verify
+192.0.2.20,exam-srv,Out of scope,,Scanned by mistake due to /27 instead of /28, not analysed
